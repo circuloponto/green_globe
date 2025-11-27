@@ -1,0 +1,153 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.backgroundWrapper {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.backgroundVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.backgroundOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 15, 10, 0.4) 0%,
+    rgba(10, 15, 10, 0.6) 50%,
+    rgba(10, 15, 10, 0.9) 100%
+  );
+  z-index: 1;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 2rem;
+  max-width: 1200px;
+}
+
+.tagline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  font-size: 0.875rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.taglineYear {
+  color: var(--color-accent);
+  font-weight: 500;
+}
+
+.taglineDivider {
+  width: 40px;
+  height: 1px;
+  background-color: var(--color-text-muted);
+}
+
+.taglineText {
+  font-weight: 300;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 12vw, 10rem);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  margin-bottom: 2rem;
+}
+
+.titleAccent {
+  font-style: italic;
+  color: var(--color-accent);
+}
+
+.subtitle {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  font-weight: 300;
+  color: var(--color-text-muted);
+  max-width: 600px;
+  margin: 0 auto 4rem;
+  line-height: 1.8;
+}
+
+.scrollIndicator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.scrollText {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.scrollLine {
+  width: 1px;
+  height: 60px;
+  background-color: var(--color-accent);
+  transform-origin: top;
+}
+
+.decorativeElements {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.floatingLeaf {
+  position: absolute;
+  font-size: 3rem;
+  opacity: 0.6;
+  top: 20%;
+  left: 10%;
+}
+
+.leaf2 {
+  top: auto;
+  bottom: 30%;
+  left: auto;
+  right: 15%;
+  font-size: 2.5rem;
+}
+
+@media (max-width: 768px) {
+  .tagline {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .taglineDivider {
+    width: 30px;
+  }
+
+  .floatingLeaf {
+    font-size: 2rem;
+  }
+
+  .leaf2 {
+    font-size: 1.75rem;
+  }
+}

@@ -1,0 +1,27 @@
+.textReveal {
+  display: inline-flex;
+  flex-wrap: wrap;
+}
+
+.word {
+  display: inline-block;
+  transform-origin: center bottom;
+}
+
+.charReveal {
+  display: inline-block;
+}
+
+.char {
+  display: inline-block;
+}
+
+.lineRevealWrapper {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.lineReveal {
+  display: inline-block;
+}

@@ -1,0 +1,76 @@
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  margin-left: -20px;
+  margin-top: -20px;
+  border: 1px solid var(--color-accent);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: width 0.3s var(--ease-out-expo), 
+              height 0.3s var(--ease-out-expo),
+              margin 0.3s var(--ease-out-expo),
+              border-color 0.3s ease,
+              background-color 0.3s ease;
+}
+
+.cursor.hovering {
+  width: 60px;
+  height: 60px;
+  margin-left: -30px;
+  margin-top: -30px;
+  background-color: rgba(67, 122, 93, 0.15);
+  border-color: var(--color-accent-light);
+  backdrop-filter: blur(4px);
+}
+
+.cursor.hidden {
+  opacity: 0;
+}
+
+.cursorText {
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.cursorDot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  margin-top: -3px;
+  background-color: var(--color-accent);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 10000;
+  box-shadow: 0 0 10px rgba(67, 122, 93, 0.5);
+}
+
+.cursorDot.hidden {
+  opacity: 0;
+}
+
+@media (max-width: 768px) {
+  .cursor,
+  .cursorDot {
+    display: none;
+  }
+}
+
+@media (hover: none) {
+  .cursor,
+  .cursorDot {
+    display: none;
+  }
+}
